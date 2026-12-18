@@ -1,0 +1,4 @@
+Encoder,Clusters,Silhouette,Davies-Bouldin,Calinski-Harabasz
+Gene-level TabNet,2,0.3219,2.2481,155.433197
+Combined MS-ConTab,2,0.2328,2.7119,118.8461
+Chromosome-level TabNet,2,0.2045,2.5382,143.172104
