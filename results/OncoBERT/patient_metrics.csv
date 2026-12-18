@@ -1,0 +1,2 @@
+Embedding type,Observations,Features,Finite values (%),NaN values,Infinite values,Zero vectors,Mean feature value,Feature standard deviation,Mean embedding norm,Active features,Mean feature variance,PCA components for 90% variance,PCA components for 95% variance,Mean pairwise cosine similarity
+patient,968,128,100.0,0,0,0,-0.006301104,0.9704479,10.9794445,128,0.05139214,9,16,0.94538933
