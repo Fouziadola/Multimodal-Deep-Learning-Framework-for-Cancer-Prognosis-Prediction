@@ -1,0 +1,5 @@
+Metric,Value
+Number of clusters,2.0
+Silhouette Score,0.5358076095581055
+Davies-Bouldin Index,0.7640307790477816
+Calinski-Harabasz Index,113.27365112304688

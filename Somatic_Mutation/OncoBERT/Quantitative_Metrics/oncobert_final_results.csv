@@ -1,0 +1,36 @@
+Metric,Value
+Encoder,Adapted OncoBERT
+Number of patients,1073
+Input genes,100
+Embedding dimension,128
+Unique input profiles,786
+Unique embedding rows,790
+Trainable parameters,295297
+Best epoch,23
+Training loss,1.0881349595980383
+Validation loss,1.109378695487976
+Test loss,1.0201916043062387
+Loss generalization gap,0.021243735889937776
+Training AUPRC,0.19085504334793682
+Validation AUPRC,0.23774646372953015
+Test AUPRC,0.1757093547026277
+Test AUROC,0.7868624030369858
+Test Accuracy,0.9561076604554866
+Test Balanced Accuracy,0.5931503242157927
+Test Precision,0.26666666666666666
+Test Recall,0.20512820512820512
+Test Positive F1,0.2318840579710145
+Test Macro F1,0.6046462063086104
+Test MCC,0.21160208521670656
+Frequency baseline AUPRC,0.10736502783629286
+Frequency baseline AUROC,0.7167637668279517
+Silhouette Score,0.5358076
+Davies-Bouldin Index,0.7640307790477816
+Calinski-Harabasz Index,113.27365
+PCA explained variance (2D),0.93800735
+PCA components for 95% variance,3
+PCA Trustworthiness,0.9425854027174644
+UMAP Trustworthiness,0.9695220972990599
+t-SNE Trustworthiness,0.9767192577757509
+Training time (s),10.335343837738037
+Inference time per patient (ms),0.0766694117427245
