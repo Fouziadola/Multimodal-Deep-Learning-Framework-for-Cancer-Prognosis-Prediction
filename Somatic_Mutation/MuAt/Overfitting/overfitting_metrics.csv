@@ -1,0 +1,9 @@
+Metric,Value
+Best epoch,27.0
+Training loss,1.053093272423776
+Validation loss,1.1063662552685471
+Loss generalization gap,0.05327298284477111
+Training AUPRC,0.20355365760372948
+Validation AUPRC,0.25116215114637935
+AUPRC generalization gap,-0.04760849354264987
+Training time (seconds),16.141590356826782

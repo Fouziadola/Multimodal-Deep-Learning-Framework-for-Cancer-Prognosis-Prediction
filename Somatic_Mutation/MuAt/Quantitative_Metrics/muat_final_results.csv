@@ -1,0 +1,36 @@
+Metric,Value
+Encoder,Adapted MuAt
+Number of patients,1073
+Input genes,100
+Embedding dimension,128
+Unique input profiles,786
+Unique embedding rows,790
+Trainable parameters,377857
+Best epoch,27
+Training loss,1.053093272423776
+Validation loss,1.1063662552685471
+Test loss,0.9871162879541053
+Loss generalization gap,0.05327298284477111
+Training AUPRC,0.20355365760372948
+Validation AUPRC,0.25116215114637935
+Test AUPRC,0.18442857336829374
+Test AUROC,0.8050097100161284
+Test Accuracy,0.9540372670807453
+Test Balanced Accuracy,0.610669497383233
+Test Precision,0.2676056338028169
+Test Recall,0.24358974358974358
+Test Positive F1,0.2550335570469799
+Test Macro F1,0.6156603375920651
+Test MCC,0.23164696404460033
+Frequency baseline AUPRC,0.10736502783629286
+Frequency baseline AUROC,0.7167637668279517
+Silhouette Score,0.22823301
+Davies-Bouldin Index,1.4976991457523594
+Calinski-Harabasz Index,36.966656
+PCA explained variance (2D),0.49710575
+PCA components for 95% variance,28
+PCA Trustworthiness,0.8226053199200668
+UMAP Trustworthiness,0.9422784486614274
+t-SNE Trustworthiness,0.9554212466318116
+Training time (s),16.141590356826782
+Inference time per patient (ms),0.07457062115984772

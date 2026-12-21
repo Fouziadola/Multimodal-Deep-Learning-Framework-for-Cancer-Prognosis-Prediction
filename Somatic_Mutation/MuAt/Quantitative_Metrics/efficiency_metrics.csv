@@ -1,0 +1,6 @@
+Metric,Value
+Trainable parameters,377857.0
+Training time (s),16.141590356826782
+Mean inference time (s),0.0800142765045166
+Inference time per patient (ms),0.07457062115984772
+Parameter size (MiB),1.4414100646972656
